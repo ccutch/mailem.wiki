@@ -15,6 +15,6 @@ We are going to use a basic server-client architecture. The server will be compo
 
 # Building Blocks View
 
-![UML Diagram ](https://cdn.discordapp.com/attachments/847942822921109535/938684844592992346/MailEm_UML.png)
+![UML Diagram ](https://cdn.discordapp.com/attachments/860735170893709312/938685347066425414/MailEm_UML.png)
 
 
